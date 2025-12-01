@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93e1bd042e077bc4782470d85194f5db, type: 3}
+  m_Name: RadioTextSO
+  m_EditorClassIdentifier: 
+  radioTexts:
+  - dateMin: 0
+    dateMax: 100
+    text: "\u6ECB\u6ECB...\u6ECB..."
+  - dateMin: 0
+    dateMax: 100
+    text: "...\u4ECA\u65E5\u5929\u6C14\uFF1A\u66B4\u96E8\u3002\u8BF7\u5C0F\u5FC3\u884C\u52A8\uFF0C\u4EE5\u81EA\u8EAB\u5B89\u5371\u4E3A\u5148\u3002"
+  - dateMin: 0
+    dateMax: 5
+    text: "...\u6301\u7EED\u4E0D\u65AD\u7684\u66B4\u96E8\u5DF2\u7ECF\u6DF9\u6CA1\u4E86\u5927\u7247\u9646\u5730\uFF0C\u6D77\u6D0B\u9762\u79EF\u6025\u5267\u6269\u5F20\u3002\u6C14\u8C61\u4E13\u5BB6\u8868\u793A..."
+  - dateMin: 0
+    dateMax: 5
+    text: "\u6D77\u6D0B\u751F\u7269\u7684\u6570\u91CF\u548C\u79CD\u7C7B\u51FA\u73B0\u4E86\u60CA\u4EBA\u7684\u589E\u957F\u3002\u4E00\u4E9B\u672A\u77E5\u751F\u7269\u751F\u7269\u4E5F\u51FA\u73B0\u5728\u4E86\u6D45\u6D77\u533A\u57DF\uFF0C\u5982\u65E0\u5FC5\u8981\u8BF7\u52FF\u9760\u8FD1\u6D77\u5CB8\u3002"
+  - dateMin: 15
+    dateMax: 18
+    text: "\u80FD\u542C\u89C1\u5417\uFF1F\u6709\u6CA1\u6709\u4EBA\u6709\u611F\u5192\u836F\uFF1F\u53EF\u4EE5\u62FF\u6DE1\u6C34\u6362\uFF01\u6211\u5728..."
+  - dateMin: 25
+    dateMax: 30
+    text: "\u4E13\u5BB6\u63D0\u51FA\u5EFA\u8BBE\u6D6E\u5C9B\u7684\u8BBE\u60F3\uFF0C\u8BDA\u9080\u793E\u4F1A\u5404\u754C\u4EBA\u58EB\u53C2\u4E0E..."
+  - dateMin: 7
+    dateMax: 17
+    text: "\u4E09\u53F7\u7814\u7A76\u6240\u4ECA\u65E5\u53D1\u73B0...\u8BE5\u9879\u76EE\u6709\u671B..."
